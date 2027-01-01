@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:48:00.574Z",
+  "generated_at": "2027-01-01T19:48:43.462Z",
   "summary": {
     "total": 7,
     "reachable": 7,
@@ -11,50 +11,50 @@
       "id": "us10y",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 136,
-      "checked_at": "2027-01-01T06:47:55.523Z"
+      "latency_ms": 80,
+      "checked_at": "2027-01-01T19:48:40.148Z"
     },
     {
       "id": "ecb",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 548,
-      "checked_at": "2027-01-01T06:47:56.322Z"
+      "latency_ms": 371,
+      "checked_at": "2027-01-01T19:48:40.769Z"
     },
     {
       "id": "boe",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 452,
-      "checked_at": "2027-01-01T06:47:57.024Z"
+      "latency_ms": 42,
+      "checked_at": "2027-01-01T19:48:41.061Z"
     },
     {
       "id": "boc",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 152,
-      "checked_at": "2027-01-01T06:47:57.425Z"
+      "latency_ms": 48,
+      "checked_at": "2027-01-01T19:48:41.359Z"
     },
     {
       "id": "rba",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 993,
-      "checked_at": "2027-01-01T06:47:58.668Z"
+      "latency_ms": 298,
+      "checked_at": "2027-01-01T19:48:41.907Z"
     },
     {
       "id": "riksbank",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 1001,
-      "checked_at": "2027-01-01T06:47:59.919Z"
+      "latency_ms": 770,
+      "checked_at": "2027-01-01T19:48:42.928Z"
     },
     {
       "id": "global-yields",
       "status": "reachable",
       "http_status": 200,
-      "latency_ms": 154,
-      "checked_at": "2027-01-01T06:48:00.323Z"
+      "latency_ms": 34,
+      "checked_at": "2027-01-01T19:48:43.212Z"
     }
   ]
 }
